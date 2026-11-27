@@ -1452,91 +1452,151 @@
 # else:
 #     print("We are in else block ")
 
-print("===WEEK 9 SESSION 1 MORNING===")
+# print("===WEEK 9 SESSION 1 MORNING===")
 
-import requests
-import json
+# import requests
+# import json
 
-response = requests.get("http://api.open-notify.org/iss-now.json")
-print("Response Status Code:", response.status_code)
-print("Structured Response JSON:", response.json())
-#print("Raw Response Text:", response.text)
+# response = requests.get("http://api.open-notify.org/iss-now.json")
+# print("Response Status Code:", response.status_code)
+# print("Structured Response JSON:", response.json())
+# #print("Raw Response Text:", response.text)
 
-from datetime import datetime
-time=datetime.fromtimestamp(1795777139)
-print("The time the ISS rover  is moving at:", time)
+# from datetime import datetime
+# time=datetime.fromtimestamp(1795777139)
+# print("The time the ISS rover  is moving at:", time)
 
-response1 = requests.get("http://api.open-notify.org/fake-api")
-print("Unknown resource")
-print("Response Status Code:", response1.status_code)
+# response1 = requests.get("http://api.open-notify.org/fake-api")
+# print("Unknown resource")
+# print("Response Status Code:", response1.status_code)
 
-print("===ASTROS IN SPACE===")
+# print("===ASTROS IN SPACE===")
 
-def jprint_json(json_data):
-    print(json.dumps(json_data, indent=4, sort_keys=True))
+# def jprint_json(json_data):
+#     print(json.dumps(json_data, indent=4, sort_keys=True))
 
-response3 = requests.get("http://api.open-notify.org/astros.json")
-print("Response Status Code:", response3.status_code)
-print("Structured Response JSON:", response3.json())
-print("Structured Response JSON Pretty Print:")
-jprint_json(response3.json())
-#print("Raw Response Text:", response3.text)
-
-
+# response3 = requests.get("http://api.open-notify.org/astros.json")
+# print("Response Status Code:", response3.status_code)
+# print("Structured Response JSON:", response3.json())
+# print("Structured Response JSON Pretty Print:")
+# jprint_json(response3.json())
+# #print("Raw Response Text:", response3.text)
 
 
 
 
 
-print("===GET POST PUT PATCH DELETE===")
-# print("===BITCOIN COIN===")
-# bitcoin_api_url =  "https://pro-api.coinmarketcap.com/public-api/v2/simple/price?symbol=BTC,ETH&convert=USD"
-# response2 = requests.get(bitcoin_api_url)
-# print("Response Status Code:", response2.status_code)
-# print("Structured Response JSON:", response2.json())
-
-api_url = "https://jsonplaceholder.typicode.com/todos/1"
-response4 = requests.get(api_url)
-print("Response Status Code:", response4.status_code)
-print(" GET Structured Response JSON:", response4.json())
-
-postData = {"userId": 1,"title": "Buy milk","completed": False}
-response5 = requests.post("https://jsonplaceholder.typicode.com/todos", json=postData)
-print("Response Status Code:", response5.status_code)
-print(" POST Structured Response JSON:", response5.json())
 
 
-response6 = requests.get("https://jsonplaceholder.typicode.com/todos/10")
-print("Response Status Code:", response6.status_code)   
-print(" GET  Structured Response JSON:", response6.json())
+# print("===GET POST PUT PATCH DELETE===")
+# # print("===BITCOIN COIN===")
+# # bitcoin_api_url =  "https://pro-api.coinmarketcap.com/public-api/v2/simple/price?symbol=BTC,ETH&convert=USD"
+# # response2 = requests.get(bitcoin_api_url)
+# # print("Response Status Code:", response2.status_code)
+# # print("Structured Response JSON:", response2.json())
 
-updateData = {"userId": 1,"title": "Car wash","completed": True}
-response7 = requests.put("https://jsonplaceholder.typicode.com/todos/10", json=updateData)
-print("Response Status Code:", response7.status_code)   
-print(" PUT Structured Response JSON:", response7.json())
+# api_url = "https://jsonplaceholder.typicode.com/todos/1"
+# response4 = requests.get(api_url)
+# print("Response Status Code:", response4.status_code)
+# print(" GET Structured Response JSON:", response4.json())
+
+# postData = {"userId": 1,"title": "Buy milk","completed": False}
+# response5 = requests.post("https://jsonplaceholder.typicode.com/todos", json=postData)
+# print("Response Status Code:", response5.status_code)
+# print(" POST Structured Response JSON:", response5.json())
 
 
-patchData = {"title": "Cleaning and polishing"}
-response8 = requests.patch("https://jsonplaceholder.typicode.com/todos/10", json=patchData)
-print("Response Status Code:", response8.status_code)
-print(" PATCH Structured Response JSON:", response8.json())
+# response6 = requests.get("https://jsonplaceholder.typicode.com/todos/10")
+# print("Response Status Code:", response6.status_code)   
+# print(" GET  Structured Response JSON:", response6.json())
 
-#delete sample
+# updateData = {"userId": 1,"title": "Car wash","completed": True}
+# response7 = requests.put("https://jsonplaceholder.typicode.com/todos/10", json=updateData)
+# print("Response Status Code:", response7.status_code)   
+# print(" PUT Structured Response JSON:", response7.json())
 
-response9 = requests.delete("https://jsonplaceholder.typicode.com/todos/10")
-print("Response Status Code:", response9.status_code)   
-print(" DELETE Structured Response JSON:", response9.json())
 
-NASA_API_KEY = "CP6DCLdknH9LTCbCh6PpJ8TcBNbpHHKBmk6pMbMk"
+# patchData = {"title": "Cleaning and polishing"}
+# response8 = requests.patch("https://jsonplaceholder.typicode.com/todos/10", json=patchData)
+# print("Response Status Code:", response8.status_code)
+# print(" PATCH Structured Response JSON:", response8.json())
 
-donki_api_url = "http://api.nasa.gov/DONKI/CMEAnalysis?startDate=2016-09-01&endDate=2016-09-30&mostAccurateOnly=true&speed=500&halfAngle=30&catalog=ALL&api_key=CP6DCLdknH9LTCbCh6PpJ8TcBNbpHHKBmk6pMbMk"
-response10 = requests.get(donki_api_url)
-print("Response Status Code:", response10.status_code)
-print("Structured Response JSON:", response10.json())
-jprint_json(response10.json())
+# #delete sample
 
-gms = "https://api.nasa.gov/DONKI/GST?startDate=2016-01-01&endDate=2016-01-30&api_key=CP6DCLdknH9LTCbCh6PpJ8TcBNbpHHKBmk6pMbMk"
-response11 = requests.get(gms)
-print("Response Status Code:", response11.status_code)
-print("Structured Response JSON:", response11.json())
-jprint_json(response11.json())
+# response9 = requests.delete("https://jsonplaceholder.typicode.com/todos/10")
+# print("Response Status Code:", response9.status_code)   
+# print(" DELETE Structured Response JSON:", response9.json())
+
+# NASA_API_KEY = "CP6DCLdknH9LTCbCh6PpJ8TcBNbpHHKBmk6pMbMk"
+
+# donki_api_url = "http://api.nasa.gov/DONKI/CMEAnalysis?startDate=2016-09-01&endDate=2016-09-30&mostAccurateOnly=true&speed=500&halfAngle=30&catalog=ALL&api_key=CP6DCLdknH9LTCbCh6PpJ8TcBNbpHHKBmk6pMbMk"
+# response10 = requests.get(donki_api_url)
+# print("Response Status Code:", response10.status_code)
+# print("Structured Response JSON:", response10.json())
+# jprint_json(response10.json())
+
+# gms = "https://api.nasa.gov/DONKI/GST?startDate=2016-01-01&endDate=2016-01-30&api_key=CP6DCLdknH9LTCbCh6PpJ8TcBNbpHHKBmk6pMbMk"
+# response11 = requests.get(gms)
+# print("Response Status Code:", response11.status_code)
+# print("Structured Response JSON:", response11.json())
+# jprint_json(response11.json())
+
+print("===WEEK 9 SESSION 2 AFTERNOON===")
+
+import qrcode
+
+data = "My name is Jone Doe and I am a software engineer"
+qr_image = qrcode.make(data)
+qr_image.save("my_qrcode.png")
+
+color_qr = qrcode.QRCode(version=1, box_size=10, border=5)
+color_qr.add_data(data)
+color_qr.make(fit=True)
+img = color_qr.make_image(fill_color="blue", back_color="white")
+img.save("my_colored_qrcode.png")
+
+
+from faker import Faker
+
+fake = Faker()
+print("Fake Name:", fake.name())
+print("Fake Address:", fake.address())
+
+print("Fake Email:", fake.email())
+print("Fake Phone Number:", fake.phone_number())
+
+for i in range(5):
+    print("Fake Names:", fake.name())
+
+print("15 random names from different countries:")
+fakeItalian = Faker(['ja_JP', 'it_IT', 'fr_FR', 'de_DE', 'es_ES', 'en_US'])    
+for name in range(15):
+    print(fakeItalian.name())
+
+print("===CPU INFORMATION========\n")
+import psutil
+print("My cpu times", psutil.cpu_times())
+print("My cpu counts", psutil.cpu_count())
+print("Idle cpu counts",psutil.cpu_count(logical=False)) #Number of idle CPU ​
+
+print("My cpu stats",psutil.cpu_stats())        #CPU usage​
+
+print("My cpu freq",psutil.cpu_freq())
+print("My cpu load",psutil.getloadavg())
+
+print("===RAM MEMORY INFORMATION========\n")
+print('RAM memory % used:', psutil.virtual_memory()[2])
+print("Available virtual memory", psutil.virtual_memory().available)
+print("My total virtual memory ", psutil.virtual_memory().total)
+print("My virtual memory in kilobyte", psutil.virtual_memory().total /(1024 ** 1))
+print("My virtual memory in megabyte",psutil.virtual_memory().total /1024/1024) 
+
+print("My virtual memory in gigabyte ",psutil.virtual_memory().total /(1024 ** 3))
+psutil.swap_memory() 
+
+
+import pyshorteners
+#invoke the pyshortener object​
+myurl= pyshorteners.Shortener()
+#using the object, call the tinyurl method and pass the link​
+print(myurl.tinyurl.short('https://www.marvel.com/'))
