@@ -1541,62 +1541,120 @@
 # print("Structured Response JSON:", response11.json())
 # jprint_json(response11.json())
 
-print("===WEEK 9 SESSION 2 AFTERNOON===")
+# print("===WEEK 9 SESSION 2 AFTERNOON===")
 
-import qrcode
+# import qrcode
 
-data = "My name is Jone Doe and I am a software engineer"
-qr_image = qrcode.make(data)
-qr_image.save("my_qrcode.png")
+# data = "My name is Jone Doe and I am a software engineer"
+# qr_image = qrcode.make(data)
+# qr_image.save("my_qrcode.png")
 
-color_qr = qrcode.QRCode(version=1, box_size=10, border=5)
-color_qr.add_data(data)
-color_qr.make(fit=True)
-img = color_qr.make_image(fill_color="blue", back_color="white")
-img.save("my_colored_qrcode.png")
-
-
-from faker import Faker
-
-fake = Faker()
-print("Fake Name:", fake.name())
-print("Fake Address:", fake.address())
-
-print("Fake Email:", fake.email())
-print("Fake Phone Number:", fake.phone_number())
-
-for i in range(5):
-    print("Fake Names:", fake.name())
-
-print("15 random names from different countries:")
-fakeItalian = Faker(['ja_JP', 'it_IT', 'fr_FR', 'de_DE', 'es_ES', 'en_US'])    
-for name in range(15):
-    print(fakeItalian.name())
-
-print("===CPU INFORMATION========\n")
-import psutil
-print("My cpu times", psutil.cpu_times())
-print("My cpu counts", psutil.cpu_count())
-print("Idle cpu counts",psutil.cpu_count(logical=False)) #Number of idle CPU ​
-
-print("My cpu stats",psutil.cpu_stats())        #CPU usage​
-
-print("My cpu freq",psutil.cpu_freq())
-print("My cpu load",psutil.getloadavg())
-
-print("===RAM MEMORY INFORMATION========\n")
-print('RAM memory % used:', psutil.virtual_memory()[2])
-print("Available virtual memory", psutil.virtual_memory().available)
-print("My total virtual memory ", psutil.virtual_memory().total)
-print("My virtual memory in kilobyte", psutil.virtual_memory().total /(1024 ** 1))
-print("My virtual memory in megabyte",psutil.virtual_memory().total /1024/1024) 
-
-print("My virtual memory in gigabyte ",psutil.virtual_memory().total /(1024 ** 3))
-psutil.swap_memory() 
+# color_qr = qrcode.QRCode(version=1, box_size=10, border=5)
+# color_qr.add_data(data)
+# color_qr.make(fit=True)
+# img = color_qr.make_image(fill_color="blue", back_color="white")
+# img.save("my_colored_qrcode.png")
 
 
-import pyshorteners
-#invoke the pyshortener object​
-myurl= pyshorteners.Shortener()
-#using the object, call the tinyurl method and pass the link​
-print(myurl.tinyurl.short('https://www.marvel.com/'))
+# from faker import Faker
+
+# fake = Faker()
+# print("Fake Name:", fake.name())
+# print("Fake Address:", fake.address())
+
+# print("Fake Email:", fake.email())
+# print("Fake Phone Number:", fake.phone_number())
+
+# for i in range(5):
+#     print("Fake Names:", fake.name())
+
+# print("15 random names from different countries:")
+# fakeItalian = Faker(['ja_JP', 'it_IT', 'fr_FR', 'de_DE', 'es_ES', 'en_US'])    
+# for name in range(15):
+#     print(fakeItalian.name())
+
+# print("===CPU INFORMATION========\n")
+# import psutil
+# print("My cpu times", psutil.cpu_times())
+# print("My cpu counts", psutil.cpu_count())
+# print("Idle cpu counts",psutil.cpu_count(logical=False)) #Number of idle CPU ​
+
+# print("My cpu stats",psutil.cpu_stats())        #CPU usage​
+
+# print("My cpu freq",psutil.cpu_freq())
+# print("My cpu load",psutil.getloadavg())
+
+# print("===RAM MEMORY INFORMATION========\n")
+# print('RAM memory % used:', psutil.virtual_memory()[2])
+# print("Available virtual memory", psutil.virtual_memory().available)
+# print("My total virtual memory ", psutil.virtual_memory().total)
+# print("My virtual memory in kilobyte", psutil.virtual_memory().total /(1024 ** 1))
+# print("My virtual memory in megabyte",psutil.virtual_memory().total /1024/1024) 
+
+# print("My virtual memory in gigabyte ",psutil.virtual_memory().total /(1024 ** 3))
+# psutil.swap_memory() 
+
+
+# import pyshorteners
+# #invoke the pyshortener object​
+# myurl= pyshorteners.Shortener()
+# #using the object, call the tinyurl method and pass the link​
+# print(myurl.tinyurl.short('https://www.marvel.com/'))
+
+print("===WEEK 10 SESSION 1 MORNING===")
+
+import logging
+import coloredlogs, logging
+
+log = logging.getLogger("HotelApp")
+
+coloredlogs.install(level='DEBUG', logger=log)
+log.setLevel(logging.DEBUG)
+logging.basicConfig(filename='hotel_app.log', level=logging.DEBUG,
+             format='%(asctime)s - %(levelname)s - %(lineno)d - %(message)s- %(pathname)s')
+
+log.debug("This is a debug message")
+log.info("This is a normal info message") 
+log.warning("Use Uppercase for your password")
+log.error("Did you divide by zero?")   
+log.critical("Internet is down)")
+
+def add(x, y):
+    log.debug("Adding %s and %s", x, y)
+    log.info("The result of adding x and y is: %s", x + y)
+    return x + y
+
+def subtract(x, y):
+    log.debug("Subtracting %s from %s", y, x)
+    log.warning("X should be higher than y; the result of subtracting x and y is: %s", x - y)
+    return x - y
+
+def divide(x, y):
+    log.debug("Dividing %s by %s", x, y)
+    if y == 0:
+        log.error("Cannot divide by zero")
+        return None
+    log.info("The result of dividing x by y is: %s", x / y)
+    return x / y
+
+def makeUpperCase(text):
+    log.debug("Converting string to uppercase: %s", text)
+    log.info("The uppercase version of the string is: %s", text.upper())
+    return text.upper()
+
+def checkTemp(temp):
+    log.debug("Checking temperature: %s", temp)
+    if temp < 0:
+        log.warning("Temperature is below freezing point")
+    elif temp > 100:
+        log.warning("Temperature is above boiling point")
+    elif temp < 20:
+        log.warning("Temperature is below normal range")
+    else:
+        log.info("Temperature is within normal range")
+add(5, 10)
+subtract(10, 5)
+divide(10, 0)
+checkTemp(-5)
+checkTemp(50)
+checkTemp(105)

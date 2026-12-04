@@ -1,0 +1,5 @@
+2026-12-04 10:56:32,200 - DEBUG - This is a debug message
+2026-12-04 10:56:32,202 - INFO - This is a normal info message
+2026-12-04 10:56:32,202 - WARNING - Use Uppercase for your password
+2026-12-04 10:56:32,202 - ERROR - Did you divide by zero?
+2026-12-04 10:56:32,203 - CRITICAL - Internet is down)

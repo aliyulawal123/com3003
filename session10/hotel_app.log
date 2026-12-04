@@ -1,0 +1,736 @@
+2026-12-04 11:18:33,388 - DEBUG - 1613 - This is a debug message
+2026-12-04 11:18:33,389 - INFO - 1614 - This is a normal info message
+2026-12-04 11:18:33,389 - WARNING - 1615 - Use Uppercase for your password
+2026-12-04 11:18:33,389 - ERROR - 1616 - Did you divide by zero?
+2026-12-04 11:18:33,389 - CRITICAL - 1617 - Internet is down)
+2026-12-04 11:18:33,389 - DEBUG - 1620 - Adding 5 and 10
+2026-12-04 11:18:33,389 - INFO - 1621 - The result of adding x and y is: 15
+2026-12-04 11:18:33,390 - DEBUG - 1625 - Subtracting 5 from 10
+2026-12-04 11:18:33,390 - WARNING - 1626 - X should be higher than y; the result of subtracting x and y is: 5
+2026-12-04 11:18:33,391 - DEBUG - 1630 - Dividing 10 by 0
+2026-12-04 11:18:33,391 - ERROR - 1632 - Cannot divide by zero
+2026-12-04 11:20:18,001 - DEBUG - 1613 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,003 - INFO - 1614 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,003 - WARNING - 1615 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,003 - ERROR - 1616 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - CRITICAL - 1617 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - DEBUG - 1620 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - INFO - 1621 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - DEBUG - 1625 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - WARNING - 1626 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - DEBUG - 1630 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:20:18,004 - ERROR - 1632 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,270 - DEBUG - 1613 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,270 - INFO - 1614 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,270 - WARNING - 1615 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,270 - ERROR - 1616 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,270 - CRITICAL - 1617 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,270 - DEBUG - 1620 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - INFO - 1621 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - DEBUG - 1625 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - WARNING - 1626 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - DEBUG - 1630 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - ERROR - 1632 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - DEBUG - 1638 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - WARNING - 1640 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - DEBUG - 1638 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,271 - INFO - 1646 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,272 - DEBUG - 1638 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:22:59,272 - WARNING - 1642 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,472 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,473 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,473 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,473 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,474 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,474 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,474 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,475 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,475 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,475 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,475 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,476 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,476 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,476 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,476 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,477 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 11:39:43,477 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,606 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,607 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,607 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,607 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,608 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,608 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,608 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,609 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,609 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,609 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,609 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,610 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,610 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,610 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,611 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,611 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:28:07,611 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,138 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,139 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,139 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,140 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,140 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,140 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,140 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,141 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,141 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,142 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,142 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,142 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,143 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,143 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,143 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,144 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,144 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,150 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,151 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,152 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:17,153 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,788 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,788 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,789 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,789 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,789 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,790 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,790 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,791 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,791 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,791 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,791 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,792 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,792 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,792 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,793 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,793 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,793 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,802 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:29:48,803 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,118 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,119 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,119 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,119 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,120 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,120 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,120 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,121 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,121 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,121 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,121 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,122 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,122 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,123 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,123 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,123 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,124 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,131 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,131 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,132 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,133 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,133 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,133 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,134 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:12,134 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,100 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,101 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,101 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,102 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,102 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,102 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,103 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,103 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,103 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,104 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,104 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,104 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,105 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,105 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,108 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,108 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,109 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,120 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,123 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,124 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,125 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,126 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:22,126 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,057 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,058 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,059 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,060 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,061 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,061 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,062 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,062 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,063 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,065 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,066 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,066 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,066 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,067 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,067 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,068 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,068 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,075 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,076 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,076 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,076 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,078 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,079 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,079 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:40,080 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,371 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,372 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,372 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,372 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,373 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,373 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,374 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,374 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,374 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,374 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,375 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,375 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,375 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,375 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,376 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,376 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,376 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,384 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,385 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,385 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,385 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,386 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,386 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,387 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,387 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,389 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,389 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,390 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:30:57,390 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,619 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,619 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,619 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,620 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,620 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,620 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,621 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,621 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,621 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,622 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,622 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,622 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,622 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,623 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,623 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,623 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,623 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,632 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,632 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,633 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,650 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,653 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,654 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,657 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,658 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,658 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:20,660 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,907 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,908 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,909 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,909 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,910 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,910 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,911 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,911 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,911 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,912 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,912 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,915 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,917 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,918 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,919 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,927 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,928 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,939 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,939 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,940 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,940 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,940 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,941 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,943 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,943 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,944 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:38,945 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,550 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,551 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,551 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,551 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,552 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,552 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,552 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,553 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,553 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,554 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,555 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,560 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,571 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,572 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,573 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,573 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,573 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,602 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,602 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,604 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,604 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,605 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,605 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,606 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,614 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,617 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,618 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,618 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:31:57,619 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,933 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,933 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,934 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,934 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,935 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,935 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,937 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,937 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,938 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,938 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,938 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,938 - DEBUG - 1641 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,939 - WARNING - 1643 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,940 - DEBUG - 1641 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,940 - INFO - 1649 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,940 - DEBUG - 1641 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:33:26,941 - WARNING - 1645 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,413 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,413 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,414 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,414 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,415 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,415 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,415 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,415 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,416 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,416 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,416 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,417 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,417 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,417 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,418 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,418 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,418 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,424 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,424 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,424 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,425 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,425 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,425 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,426 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,426 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,427 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,427 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,427 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,428 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,428 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:34:58,428 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,213 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,214 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,215 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,215 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,216 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,217 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,217 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,218 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,218 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,248 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,259 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,263 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,265 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,266 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,266 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,269 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,270 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,285 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,287 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,288 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,292 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,299 - DEBUG - 1646 - Checking temperature: 25- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,299 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,305 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,325 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,336 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,338 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,339 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,342 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,344 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,345 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,345 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:15,352 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,853 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,854 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,854 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,855 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,855 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,855 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,855 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,856 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,856 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,856 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,857 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,857 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,857 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,857 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,857 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,858 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,858 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,863 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,863 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,864 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,864 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,865 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,865 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,867 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,867 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,868 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,868 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,869 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,870 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,870 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,870 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,871 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:35:44,871 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,650 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,651 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,652 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,652 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,653 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,653 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,654 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,654 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,654 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,655 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,655 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,655 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,655 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,656 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,656 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,656 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,657 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,666 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,667 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,667 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,667 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,668 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,668 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,670 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,670 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,671 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,672 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,672 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,673 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,673 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,674 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,674 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:37:12,674 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,762 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,832 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,853 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,895 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,901 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,908 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,915 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,963 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,980 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:13,998 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,020 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,027 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,034 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,039 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,047 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,050 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,123 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,244 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,245 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,246 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,247 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,248 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,248 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,259 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,264 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,269 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,271 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,280 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,281 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,290 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,315 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,356 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:38:14,371 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,723 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,724 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,725 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,725 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,725 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,726 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,726 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,726 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,727 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,727 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,727 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,728 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,728 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,728 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,728 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,729 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,730 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,735 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,736 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,736 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,736 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,737 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,737 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,741 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,742 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,742 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,743 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,743 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,743 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,744 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,744 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,744 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:39:46,745 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,620 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,621 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,621 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,621 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,622 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,622 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,622 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,623 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,623 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,627 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,684 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,690 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,868 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,985 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:24,994 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,009 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,018 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,203 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,206 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,208 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,215 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,217 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,218 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,222 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,224 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,227 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,230 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,231 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,233 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,235 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,239 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,241 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:40:25,248 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,180 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,181 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,181 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,182 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,182 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,183 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,183 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,183 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,184 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,184 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,184 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,185 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,185 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,185 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,186 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,186 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,186 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,205 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,206 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,207 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,208 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,209 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,210 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,216 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,226 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,227 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,227 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,227 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,228 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,228 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,228 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,229 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:42:32,229 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,199 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,211 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,228 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,234 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,236 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,236 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,237 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,237 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,238 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,238 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,239 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,241 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,247 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,249 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,250 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,250 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,252 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,276 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,278 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,279 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,280 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,281 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,281 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,311 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,312 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,313 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,314 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,314 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,314 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,316 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,316 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,317 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:43:37,317 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,121 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,134 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,198 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,219 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,262 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,338 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,364 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,502 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,522 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,751 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:03,943 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,016 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,161 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,221 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,230 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,231 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,231 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,242 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,250 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,251 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,254 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,292 - DEBUG - 1646 - Checking temperature: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,320 - WARNING - 1652 - Temperature is below normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,442 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,444 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,445 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,457 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,466 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,472 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,473 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,476 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,478 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:45:04,478 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,606 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,608 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,609 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,609 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,610 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,610 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,611 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,612 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,613 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,614 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,614 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,614 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,615 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,615 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,616 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,616 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,616 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,633 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,635 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,635 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,635 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,636 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,637 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,638 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,639 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,640 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,640 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,641 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,641 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,641 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:46:58,642 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,068 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,072 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,073 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,075 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,075 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,076 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,076 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,077 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,090 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,093 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,095 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,097 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,100 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,100 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,101 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,102 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,104 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,135 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,136 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,137 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,139 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,140 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,141 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,146 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,158 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,162 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,165 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,170 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,175 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,176 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 12:47:11,177 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,677 - DEBUG - 1616 - This is a debug message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,679 - INFO - 1617 - This is a normal info message- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,681 - WARNING - 1618 - Use Uppercase for your password- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,684 - ERROR - 1619 - Did you divide by zero?- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,684 - CRITICAL - 1620 - Internet is down)- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,684 - DEBUG - 1623 - Adding 5 and 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,685 - INFO - 1624 - The result of adding x and y is: 15- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,693 - DEBUG - 1628 - Subtracting 5 from 10- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,695 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,695 - DEBUG - 1633 - Dividing 10 by 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,696 - ERROR - 1635 - Cannot divide by zero- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,696 - DEBUG - 1646 - Checking temperature: -5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,701 - WARNING - 1648 - Temperature is below freezing point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,702 - DEBUG - 1646 - Checking temperature: 50- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,720 - INFO - 1654 - Temperature is within normal range- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,721 - DEBUG - 1646 - Checking temperature: 105- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,722 - WARNING - 1650 - Temperature is above boiling point- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,738 - DEBUG - 1623 - Adding 2 and 3- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,739 - INFO - 1624 - The result of adding x and y is: 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,739 - DEBUG - 1623 - Adding -1 and 1- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,740 - INFO - 1624 - The result of adding x and y is: 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,740 - DEBUG - 1633 - Dividing 10 by 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,755 - INFO - 1637 - The result of dividing x by y is: 5.0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,777 - DEBUG - 1641 - Converting string to uppercase: hello- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,778 - INFO - 1642 - The uppercase version of the string is: HELLO- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,792 - DEBUG - 1641 - Converting string to uppercase: Test- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,793 - INFO - 1642 - The uppercase version of the string is: TEST- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,796 - DEBUG - 1628 - Subtracting 3 from 5- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,799 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: 2- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,800 - DEBUG - 1628 - Subtracting 5 from 0- c:\Users\aws.admin\Documents\com3003\lesson.py
+2026-12-04 14:20:28,800 - WARNING - 1629 - X should be higher than y; the result of subtracting x and y is: -5- c:\Users\aws.admin\Documents\com3003\lesson.py

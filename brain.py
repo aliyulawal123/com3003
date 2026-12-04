@@ -127,20 +127,51 @@
 # # View after return
 # library.show_available_books()
 
-import numpy as np
+# import numpy as np
 
-print("======CORE DATA STRUCTURES===")
-a = np.array([1,2,3,4,5])
-print(a, type(a))
-print("Dimensions of the mattrix", a.shape)
-print("Data type in NP ",a.dtype)
+# print("======CORE DATA STRUCTURES===")
+# a = np.array([1,2,3,4,5])
+# print(a, type(a))
+# print("Dimensions of the mattrix", a.shape)
+# print("Data type in NP ",a.dtype)
 
-b = np.array([[1,2,3],
-             [5,6,7]])
-print("Shape of the matrix: ", b.shape)
+# b = np.array([[1,2,3],
+#              [5,6,7]])
+# print("Shape of the matrix: ", b.shape)
 
-print("=======ARRAY CREATION FUNCTIONS==")
-print(np.zeros((3,4)))
-print(np.ones((2,3)))
-print(np.full((2,2),7))
-print(np.eye(3))
+# print("=======ARRAY CREATION FUNCTIONS==")
+# print(np.zeros((3,4)))
+# print(np.ones((2,3)))
+# print(np.full((2,2),7))
+# print(np.eye(3))
+
+print("===file for unit testing===")
+
+import unittest
+from lesson import add, checkTemp, subtract, divide, makeUpperCase
+
+class TestMathFunctions(unittest.TestCase):
+    def test_add(self):
+        self.assertEqual(add(2, 3), 5)
+        self.assertEqual(add(-1, 1), 0)
+
+    def test_subtract(self):
+        self.assertEqual(subtract(5, 3), 2)
+        self.assertEqual(subtract(0, 5), -5)
+
+    def test_divide(self):
+        self.assertEqual(divide(10, 2), 5)
+        # with self.assertRaises(ZeroDivisionError):
+        #     divide(10, 0)
+
+    def test_makeUpperCase(self):
+        self.assertEqual(makeUpperCase("hello"), "HELLO")
+        self.assertEqual(makeUpperCase("Test"), "TEST")
+
+    def test_Compare(self):
+        first = "apple"
+        second = "banana"
+        message = "The two strings should not be equal"
+        self.assertNotEqual(first, second, message)
+
+unittest.main()
