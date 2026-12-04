@@ -1646,12 +1646,16 @@ def checkTemp(temp):
     log.debug("Checking temperature: %s", temp)
     if temp < 0:
         log.warning("Temperature is below freezing point")
+        return ("Temperature is below freezing point", temp)
     elif temp > 100:
         log.warning("Temperature is above boiling point")
-    elif temp < 20:
+        return "Temperature is above boiling point"
+    elif temp < 10:
         log.warning("Temperature is below normal range")
+        return "Temperature is below normal range"
     else:
         log.info("Temperature is within normal range")
+        return "Temperature is within normal range"
 add(5, 10)
 subtract(10, 5)
 divide(10, 0)
